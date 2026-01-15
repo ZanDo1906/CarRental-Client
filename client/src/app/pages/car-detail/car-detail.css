@@ -1,0 +1,1667 @@
+:root {
+  --brand: #1D7363;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --line: #dfeae7;
+  --bg: #f6faf9;
+  --shadow: 0 10px 24px rgba(0, 0, 0, .06);
+}
+
+/* page container */
+.car-detail-page {
+  padding: 24px 0 48px;
+}
+
+.tc-container {
+  padding: 0 15px;
+}
+
+.car-detail-page .container {
+  max-width: 1200px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0 auto;
+}
+
+/* ====== GALLERY SECTION - FULL WIDTH ====== */
+.gallery-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  height: 500px;
+  margin-bottom: 24px;
+}
+
+/* Main layout: 2 cột (info bên trái, price card bên phải) */
+.detail-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+/* ====== GALLERY LEFT COLUMN ====== */
+.gallery-section .main-image {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f3f6f5;
+  overflow: hidden;
+  height: 100%;
+}
+
+.gallery-section .main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.thumbnail-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.thumbnail-grid img {
+  width: 100%;
+  height: calc((500px - 24px) / 3);
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: .85;
+  transition: .2s;
+  background: #fff;
+}
+
+.thumbnail-grid img:hover,
+.thumbnail-grid img.active {
+  opacity: 1;
+
+}
+
+/* ====== INFO RIGHT COLUMN ====== */
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.car-header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.car-header .title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.car-name {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1D7363;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.actions-icons .icon-btn {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actions-icons .icon-btn:hover {
+  background: var(--bg);
+  transform: scale(1.05);
+}
+
+.actions-icons .icon-btn i {
+  color: #1D7363;
+  font-size: 25px;
+}
+
+.actions-icons .icon-btn.liked i,
+.actions-icons .icon-btn.liked {
+  color: #1D7363;
+}
+
+.actions-icons .icon-btn .bi-heart-fill {
+  color: #1D7363;
+}
+
+.rating-row {
+  margin-top: 6px;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.rating-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-row .rating,
+.rating-row .trips,
+.rating-row .location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating-row .bi-star-fill {
+  color: #FFD700;
+  font-size: 18px;
+}
+
+.rating-row .bi-graph-up,
+.rating-row .bi-geo-alt {
+  color: #1D7363;
+  font-size: 18px;
+}
+
+.rating-row .dot {
+  color: #cbd5e1;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-good {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-unknown {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+/* section title */
+.section-title {
+  margin: 0 0 12px;
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 700;
+  color: #1D7363;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title i {
+  font-size: 20px;
+}
+
+/* Đặc điểm */
+.features-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 0;
+}
+
+.feature-item i {
+  color: #1D7363;
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.feature-content {
+  flex: 1;
+}
+
+.feature-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.feature-value {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 16px;
+}
+
+/* Mô tả */
+.description-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.description-text {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #000;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Tiện nghi */
+.amenities-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.amenities-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #000;
+}
+
+.amenity-item i {
+  color: #1D7363;
+  font-size: 18px;
+}
+
+/* Điều khoản */
+.terms-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.terms-content {
+  font-family: 'Inter', sans-serif;
+}
+
+.terms-intro {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 8px 0;
+}
+
+.terms-list {
+  margin: 0 0 12px 0;
+  padding-left: 20px;
+  line-height: 1.7;
+  color: #000;
+  font-size: 16px;
+}
+
+.terms-list li {
+  margin-bottom: 4px;
+}
+
+.terms-note {
+  font-size: 16px;
+  color: #000;
+  font-style: italic;
+  margin: 0;
+}
+
+/* Chính sách hủy chuyến */
+.policy-section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px;
+}
+
+.policy-table {
+  border: none;
+}
+
+.policy-header {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  border-bottom: 1px solid var(--line);
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: #000;
+  font-size: 16px;
+}
+
+.policy-header .policy-col {
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.policy-header .policy-col:first-child {
+  border-right: 1px solid var(--line);
+}
+
+.policy-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  border-bottom: 1px solid var(--line);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+.policy-row:last-child {
+  border-bottom: none;
+}
+
+.policy-time {
+  padding: 12px 16px;
+  text-align: center;
+  font-weight: 500;
+  color: #000;
+  border-right: 1px solid var(--line);
+}
+
+.policy-fee {
+  padding: 12px 16px;
+  text-align: center;
+  color: #000;
+}
+
+/* ====== BOOKING CARD RIGHT (STICKY) ====== */
+.booking-card {
+  position: sticky;
+  top: 86px;
+  background: #E8F4F2;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 15px;
+  height: fit-content;
+}
+
+.booking-header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-price {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1D7363;
+  margin: 0;
+}
+
+.booking-price .price-unit {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Thời gian */
+.datetime-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.date-error {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #dc2626;
+  margin-top: -8px;
+  padding: 6px 10px;
+  background-color: #fee2e2;
+  border-radius: 6px;
+  border-left: 3px solid #dc2626;
+}
+
+.datetime-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.datetime-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.datetime-input {
+  font-family: 'Inter', sans-serif;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+.datetime-input:focus {
+  outline: none;
+  border-color: #1D7363;
+}
+
+/* Discount input */
+.discount-input {
+  font-family: 'Inter', sans-serif;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  width: 175px;
+  text-align: right;
+}
+
+.discount-input:focus {
+  outline: none;
+  border-color: #1D7363;
+}
+
+.discount-input::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* Điểm giao nhận */
+.pickup-section {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 12px 0;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"],
+.checkbox-item input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #1D7363;
+}
+
+.checkbox-item span {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #000;
+}
+
+.delivery-input-wrapper {
+  margin-top: 12px;
+}
+
+.delivery-input {
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+.delivery-input:focus {
+  outline: none;
+  border-color: #1D7363;
+}
+
+.delivery-input::placeholder {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* Chi phí */
+.cost-breakdown {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+.cost-label {
+  color: #000;
+  font-weight: 600;
+}
+
+.cost-value {
+  color: #000;
+  font-weight: 400;
+}
+
+.cost-value.text-muted {
+  color: #9ca3af;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.cost-row.total-before {
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+
+.cost-row.total {
+  margin-top: 12px;
+  padding-top: 16px;
+  border-top: 2px solid #1D7363;
+}
+
+.cost-row.total .cost-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.cost-row.total .cost-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1D7363;
+}
+
+/* Nút thuê xe */
+.btn-rent {
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 10px;
+  border: 0;
+  background: #1D7363;
+  color: #fff;
+  font-weight: 800;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 20px;
+}
+
+.btn-rent:hover {
+  background: #166051;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(29, 115, 99, 0.3);
+}
+
+/* Các chi phí khác */
+.other-fees {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.fee-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.fee-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.fee-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.fee-note {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+  margin: 0 0 16px 0;
+  font-style: italic;
+}
+
+/* ====== OWNER & REVIEWS ====== */
+.owner-section {
+  margin-top: 28px;
+  max-width: 66.666%;
+  /* Chiếm 2/3 như info-section trong detail-layout */
+}
+
+.owner-card {
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  margin-bottom: 12px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.owner-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.owner-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  object-fit: cover;
+}
+
+.owner-details {
+  flex: 1;
+}
+
+.owner-name {
+  margin: 0 0 8px;
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.owner-stats {
+  color: #000;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.owner-stats .stat-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.owner-stats .bi-star-fill {
+  color: #FFD700;
+  font-size: 18px;
+}
+
+.owner-stats .bi-graph-up {
+  color: #1D7363;
+  font-size: 18px;
+}
+
+.stat-divider {
+  color: #cbd5e1;
+}
+
+.owner-rating-label {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 18px;
+  color: #1D7363;
+  margin: 0 0 16px 0;
+  font-weight: 700;
+  padding-left: 0;
+  text-align: center;
+}
+
+/* Reviews Section */
+.reviews-section {
+  margin-top: 0;
+}
+
+.reviews-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stat-box {
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.stat-content {
+  flex: 1;
+  text-align: center;
+}
+
+.stat-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 4px 0;
+}
+
+.stat-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin: 0;
+}
+
+/* Review Cards Grid */
+.review-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.review-card {
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+}
+
+.review-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+
+.review-stars i {
+  color: #FFD700;
+  font-size: 14px;
+}
+
+.review-stars i:not(.filled) {
+  color: #ddd;
+}
+
+.review-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 4px 0;
+}
+
+.review-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 12px 0;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.reviewer-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer-details {
+  flex: 1;
+}
+
+.reviewer-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000;
+  margin: 0 0 2px 0;
+}
+
+.reviewer-date {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* View More Button */
+.view-more-container {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.btn-view-more {
+  font-family: 'Inter', sans-serif;
+  padding: 12px 32px;
+  border: 2px solid var(--brand);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--brand);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-view-more:hover {
+  background: var(--brand);
+  color: #fff;
+}
+
+/* ====== LIGHTBOX ====== */
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.lightbox-content {
+  max-width: 90vw;
+  max-height: 90vh;
+  position: relative;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox-counter {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  z-index: 10000;
+}
+
+.lightbox-close:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.lightbox-close i {
+  font-size: 24px;
+  color: #000;
+}
+
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  z-index: 10000;
+}
+
+.lightbox-prev {
+  left: 20px;
+}
+
+.lightbox-next {
+  right: 20px;
+}
+
+.lightbox-prev:hover,
+.lightbox-next:hover {
+  background: white;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.lightbox-prev i,
+.lightbox-next i {
+  font-size: 24px;
+  color: #000;
+}
+
+/* Cursor pointer for gallery images */
+.gallery-section .main-image,
+.thumbnail-grid img {
+  cursor: pointer;
+}
+
+.thumbnail-grid img:hover {
+  opacity: 0.8;
+  transform: scale(1.02);
+  transition: all 0.2s;
+}
+
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: popupSlideIn 0.3s ease;
+}
+
+@keyframes popupSlideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.popup-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1D7363;
+}
+
+.popup-close {
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #6b7280;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.popup-close:hover {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.popup-body {
+  padding: 24px;
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.popup-footer {
+  display: flex;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #e5e7eb;
+  justify-content: flex-end;
+}
+
+.btn-ok {
+  background: #1D7363;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-ok:hover {
+  background: #155a4d;
+}
+
+.btn-cancel {
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #e5e7eb;
+}
+
+/* Login Popup Specific Styles */
+.login-popup-content {
+  max-width: 450px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-input {
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  transition: all 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #1D7363;
+  box-shadow: 0 0 0 3px rgba(29, 115, 99, 0.1);
+}
+
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input-wrapper .form-input {
+  padding-right: 40px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  font-size: 18px;
+  color: #6b7280;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.password-toggle:hover {
+  color: #1D7363;
+}
+
+.login-error {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #dc2626;
+  padding: 10px 12px;
+  background-color: #fee2e2;
+  border-radius: 6px;
+  border-left: 3px solid #dc2626;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .detail-layout {
+    gap: 20px;
+  }
+
+  .gallery-section {
+    height: 450px;
+  }
+
+  .thumbnail-grid img {
+    height: calc((450px - 24px) / 3);
+  }
+
+  .booking-card {
+    top: 80px;
+  }
+
+  .review-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile and Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+  .tc-container {
+    padding: 0 10px;
+  }
+
+  .car-detail-page .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  /* Gallery Section - Stack vertically on mobile */
+  .gallery-section {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 8px;
+  }
+
+  .gallery-section .main-image {
+    height: 300px;
+  }
+
+  .thumbnail-grid {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+
+  .thumbnail-grid img {
+    width: calc(33.333% - 6px);
+    min-width: calc(33.333% - 6px);
+    height: 80px;
+    flex-shrink: 0;
+  }
+
+  /* Detail Layout - Stack vertically on mobile */
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Booking Card - Not sticky on mobile, full width */
+  .booking-card {
+    position: relative;
+    top: 0;
+    order: 2;
+    /* Show after info section */
+  }
+
+  /* Ensure info section comes first on mobile */
+  .info-section {
+    order: 1;
+  }
+
+  /* Car Header */
+  .car-name {
+    font-size: 24px;
+  }
+
+  .car-header .title-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .actions-icons .icon-btn {
+    width: 36px;
+    height: 36px;
+    margin-left: 4px;
+  }
+
+  .actions-icons .icon-btn i {
+    font-size: 20px;
+  }
+
+  .rating-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* Features Grid - 2 columns on mobile */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .feature-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .feature-item i {
+    font-size: 24px;
+  }
+
+  .feature-label,
+  .feature-value {
+    font-size: 14px;
+  }
+
+  /* Amenities - 2 columns on mobile */
+  .amenities-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .amenity-item {
+    font-size: 14px;
+  }
+
+  .amenity-item i {
+    font-size: 16px;
+  }
+
+  /* Policy Table - Stack on mobile */
+  .policy-header,
+  .policy-row {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-header .policy-col:first-child,
+  .policy-time {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .policy-time {
+    padding-bottom: 8px;
+  }
+
+  .policy-fee {
+    padding-top: 8px;
+  }
+
+  /* Booking Card adjustments */
+  .booking-price {
+    font-size: 24px;
+  }
+
+  .datetime-input,
+  .delivery-input,
+  .discount-input {
+    font-size: 16px;
+    /* Prevents zoom on iOS */
+  }
+
+  /* Owner Section - Full width on mobile */
+  .owner-section {
+    max-width: 100%;
+  }
+
+  .owner-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .owner-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .reviews-stats-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .stat-box {
+    padding: 12px 8px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .stat-value {
+    font-size: 14px;
+  }
+
+  /* Review Cards - 2 columns on mobile */
+  .review-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .review-card {
+    padding: 12px;
+  }
+
+  .review-title {
+    font-size: 13px;
+  }
+
+  .review-subtitle {
+    font-size: 12px;
+  }
+
+  /* Section Titles */
+  .section-title {
+    font-size: 18px;
+  }
+
+  /* Owner Rating Label */
+  .owner-rating-label {
+    font-size: 16px;
+  }
+
+  /* Lightbox adjustments */
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-close {
+    top: 10px;
+    right: 10px;
+  }
+
+  .lightbox-prev {
+    left: 10px;
+  }
+
+  .lightbox-next {
+    right: 10px;
+  }
+
+  .lightbox-counter {
+    bottom: -30px;
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  /* Popup adjustments */
+  .popup-content {
+    width: 95%;
+    margin: 20px;
+  }
+
+  .popup-header {
+    padding: 16px 20px;
+  }
+
+  .popup-header h3 {
+    font-size: 18px;
+  }
+
+  .popup-body {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  .popup-footer {
+    padding: 12px 20px;
+    flex-direction: column-reverse;
+  }
+
+  .btn-ok,
+  .btn-cancel {
+    width: 100%;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .tc-container {
+    padding: 0 8px;
+  }
+
+  .car-detail-page .container {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  /* Gallery */
+  .gallery-section .main-image {
+    height: 250px;
+  }
+
+  .thumbnail-grid img {
+    height: 70px;
+  }
+
+  /* Car Name */
+  .car-name {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  /* Features - 1 column on very small screens */
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Amenities - 1 column on very small screens */
+  .amenities-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* Review Cards - 1 column on very small screens */
+  .review-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Owner Stats Row - Stack on very small screens */
+  .reviews-stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Booking Price */
+  .booking-price {
+    font-size: 22px;
+  }
+
+  /* Button */
+  .btn-rent {
+    font-size: 18px;
+    padding: 12px 16px;
+  }
+
+  /* Cost Breakdown */
+  .cost-row {
+    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .cost-label,
+  .cost-value {
+    font-size: 14px;
+  }
+
+  /* Section Labels */
+  .section-label {
+    font-size: 14px;
+  }
+
+  /* Terms and Policy */
+  .terms-list,
+  .terms-note,
+  .policy-header,
+  .policy-row {
+    font-size: 14px;
+  }
+
+  /* Description */
+  .description-text {
+    font-size: 14px;
+  }
+
+  /* Fee Items */
+  .fee-label,
+  .fee-value,
+  .fee-note {
+    font-size: 14px;
+  }
+
+  /* Owner Section */
+  .owner-name {
+    font-size: 16px;
+  }
+
+  .owner-stats {
+    font-size: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* View More Button */
+  .btn-view-more {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}
+
+/* Large Desktop (min-width: 1400px) */
+@media (min-width: 1400px) {
+  .car-detail-page .container {
+    max-width: 1320px;
+  }
+
+  .gallery-section {
+    height: 550px;
+  }
+
+  .thumbnail-grid img {
+    height: calc((550px - 24px) / 3);
+  }
+}
+
+/* Landscape Mobile (max-height: 500px and max-width: 768px) */
+@media (max-width: 768px) and (max-height: 500px) {
+  .gallery-section .main-image {
+    height: 200px;
+  }
+
+  .thumbnail-grid {
+    display: none;
+    /* Hide thumbnails in landscape to save space */
+  }
+}

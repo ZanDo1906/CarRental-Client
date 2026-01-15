@@ -1,0 +1,198 @@
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.list-group-item {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.car-images {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.document-image {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid #007bff;
+}
+
+.list-group-item {
+    padding: 15px;
+}
+
+.car-info {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.car-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 320px;
+}
+
+.car-image {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.car-details h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 1.3em;
+}
+
+.car-details p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.price {
+    font-weight: bold;
+    color: #007bff !important;
+    font-size: 1.1em;
+}
+
+/* Review Styles */
+.review-info {
+    width: 100%;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.review-header h5 {
+    margin: 0;
+    color: #333;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.stars {
+    font-size: 1.2em;
+}
+
+.rating-number {
+    font-weight: bold;
+    color: #666;
+}
+
+.review-content {
+    font-style: italic;
+    color: #444;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.review-time {
+    color: #999;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* User Styles */
+.user-info {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.user-avatar {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #28a745;
+}
+
+.user-details h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.user-details p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.badge {
+    background-color: #007bff;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    text-transform: uppercase;
+}
+
+/* Rental Styles */
+.rental-info {
+    padding: 10px 0;
+}
+
+.rental-details h4 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 1.3em;
+}
+
+.rental-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.rental-col p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+.status-1 {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.status-2 {
+    background-color: #28a745;
+    color: white;
+}
+
+.status-3 {
+    background-color: #dc3545;
+    color: white;
+}
+
+.status-4 {
+    background-color: #6c757d;
+    color: white;
+}

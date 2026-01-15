@@ -1,0 +1,224 @@
+.become-owner-page {
+    background: white;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.become-owner-page .container {
+    max-width: 480px;
+}
+
+.brand-text {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    color: #1D7363;
+}
+
+/* Header Section */
+.header-section {
+    background: white;
+    padding: 2rem 1.5rem;
+}
+
+/* Illustration */
+.illustration {
+    max-width: 350px;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+/* Register Button */
+.register-btn {
+    background: #107363;
+    color: white;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    min-width: 250px;
+}
+
+.register-btn:hover {
+    background: #0d5d54;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(16, 115, 99, 0.3);
+}
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+.subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.875rem;
+    color: black;
+    line-height: 1.4;
+}
+
+/* Benefits Section */
+.benefits-section {
+    background: white;
+    padding: 1.5rem;
+}
+
+.section-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    color: #333;
+    line-height: 1.4;
+}
+
+.benefit-item {
+    padding: 0.75rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.benefit-item:hover {
+    background-color: #f8f9fa;
+}
+
+.benefit-icon {
+    width: 40px;
+    height: 40px;
+    color: #107363;
+}
+
+.benefit-text h3 {
+    font-size: 1.125rem;
+    color: #495057;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .header-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .benefits-section {
+        padding: 1.25rem 1rem;
+    }
+
+    .illustration {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .register-btn {
+        min-width: 100%;
+    }
+}
+
+/* Popup Styles */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.popup-content {
+    background: white;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: popupSlideIn 0.3s ease;
+}
+
+@keyframes popupSlideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.popup-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1D7363;
+}
+
+.popup-close {
+    background: none;
+    border: none;
+    font-size: 32px;
+    color: #6b7280;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.popup-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+.popup-body {
+    padding: 24px;
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.popup-footer {
+    display: flex;
+    gap: 12px;
+    padding: 16px 24px;
+    border-top: 1px solid #e5e7eb;
+    justify-content: flex-end;
+}
+
+.btn-ok {
+    background: #1D7363;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-ok:hover {
+    background: #155a4d;
+}
+
+.btn-cancel {
+    background: #f3f4f6;
+    color: #374151;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+    background: #e5e7eb;
+}

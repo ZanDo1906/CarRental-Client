@@ -1,0 +1,122 @@
+<p>test-data works!</p>
+
+<div class="container">
+    <h3>Car List</h3>
+    <div class="list-group" *ngFor="let c of cars">
+        <div class="list-group-item">
+            <div class="car-info">
+                <div class="car-images">
+                    <!-- Kiểm tra xem Anh_xe là array hay string -->
+                    <ng-container *ngIf="Array.isArray(c.Anh_xe); else singleImage">
+                        <img *ngFor="let img of c.Anh_xe" [src]="img" [alt]="c.Hang_xe + ' ' + c.Dong_xe"
+                            class="car-image" />
+                    </ng-container>
+                    <ng-template #singleImage>
+                        <img [src]="c.Anh_xe" [alt]="c.Hang_xe + ' ' + c.Dong_xe" class="car-image" />
+                    </ng-template>
+                </div>
+                <div class="car-details">
+                    <h4>{{c.Hang_xe}} {{c.Dong_xe}}</h4>
+                    <p>Biển số: {{c.Bien_so_xe}}</p>
+                    <p>Màu sắc: {{c.Mau_sac}}</p>
+                    <p>Số chỗ: {{c.So_cho}}</p>
+                    <p>Mô tả: {{c.Mo_ta}}</p>
+                    <p class="price">Giá thuê: {{c.Gia_thue | currency:'VND':'symbol':'1.0-0'}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Users Section -->
+<div class="container mt-5">
+    <h3>User List từ Local JSON</h3>
+    <div class="list-group" *ngFor="let u of users">
+        <div class="list-group-item">
+            <div class="user-info">
+                <img [src]="u.Anh_dai_dien" [alt]="u.Ho_va_ten" class="user-avatar" />
+                <div class="user-details">
+                    <h4>{{u.Ho_va_ten}}</h4>
+                    <p>📧 Email: {{u.Email}}</p>
+                    <p>📱 Phone: {{u.So_dien_thoai}}</p>
+                    <p>🆔 CCCD: {{u.Can_cuoc_cong_dan}}</p>
+                    <p>🚗 GPLX: {{u.Giay_phep_lai_xe}}</p>
+                    <p>👤 Vai trò: <span class="badge bg-info">{{getRoleName(u.Vai_tro)}}</span></p>
+                    <p>⚠️ Vi phạm: {{u.So_lan_vi_pham}} lần</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Rentals Section -->
+<div class="container mt-5">
+    <h3>🚗 Danh Sách Đơn Thuê Xe</h3>
+    <div class="list-group" *ngFor="let r of rentals">
+        <div class="list-group-item">
+            <div class="rental-info">
+                <div class="rental-details">
+                    <h4>Đơn #{{r.Ma_don_thue}} - <span class="status-badge"
+                            [ngClass]="'status-' + r.Trang_thai">{{getRentalStatus(r.Trang_thai)}}</span></h4>
+                    <div class="rental-row">
+                        <div class="rental-col">
+                            <p><strong>👤 Người thuê:</strong> {{getUserName(r.Ma_nguoi_thue)}}</p>
+                            <p><strong>🏠 Người cho thuê:</strong> {{getCarOwnerName(r.Ma_xe)}}</p>
+                            <p><strong>🚘 Xe:</strong> {{getCarName(r.Ma_xe)}}</p>
+                            <p><strong>📍 Địa điểm nhận:</strong> {{getLocationAddress(r.Ma_vi_tri_nhan)}}</p>
+                            <p><strong>📍 Địa điểm trả:</strong> {{getLocationAddress(r.Ma_vi_tri_tra)}}</p>
+                        </div>
+                        <div class="rental-col">
+                            <p><strong>📅 Nhận xe:</strong> {{r.Ngay_nhan_xe}} lúc {{r.Gio_nhan_xe}}</p>
+                            <p><strong>📅 Trả xe:</strong> {{r.Ngay_tra_xe}} lúc {{r.Gio_tra_xe}}</p>
+                            <p><strong>⏱️ Tổng ngày thuê:</strong> {{r.Tong_ngay_thue}} ngày</p>
+                            <p><strong>💰 Tổng chi phí:</strong> {{r.Tong_chi_phi | currency:'VND':'symbol':'1.0-0'}}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Admins Section -->
+<div class="container mt-5">
+    <h3>👨‍💼 Danh Sách Quản Trị Viên</h3>
+    <div class="list-group" *ngFor="let admin of admins">
+        <div class="list-group-item">
+            <div class="user-info">
+                <img [src]="admin.Anh_dai_dien" [alt]="admin.Ho_va_ten" class="user-avatar" />
+                <div class="user-details">
+                    <h4>{{admin.Ho_va_ten}}</h4>
+                    <p>🆔 Mã quản trị viên: {{admin.Ma_nguoi_dung}}</p>
+                    <p>📧 Email: {{admin.Email}}</p>
+                    <p>📱 Số điện thoại: {{admin.So_dien_thoai}}</p>
+                    <p>📅 Ngày tạo tài khoản: {{admin.Ngay_tao}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Reviews Section -->
+<div class="container mt-5">
+    <h3>⭐ Danh Sách Đánh Giá</h3>
+    <div class="list-group" *ngFor="let review of reviews">
+        <div class="list-group-item">
+            <div class="review-info">
+                <div class="review-details">
+                    <div class="review-header">
+                        <h5>Đánh giá #{{review.Ma_danh_gia}} - Đơn thuê #{{review.Ma_don_thue}}</h5>
+                        <div class="rating">
+                            <span class="stars">{{getStars(review.Diem_danh_gia)}}</span>
+                            <span class="rating-number">({{review.Diem_danh_gia}}/5)</span>
+                        </div>
+                    </div>
+                    <p class="review-content">💬 {{review.Noi_dung}}</p>
+                    <p class="review-time">🕒 {{review.Thoi_gian_gui | date:'dd/MM/yyyy HH:mm'}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

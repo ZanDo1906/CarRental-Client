@@ -1,0 +1,607 @@
+:host {
+    --color-primary: #1D7363;
+    --color-primary-text: #212121;
+    --color-secondary-text: #666;
+    --color-border: #e0e0e0;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-hover: 0 4px 16px rgba(29, 115, 99, 0.15);
+}
+
+.text-primary {
+    color: var(--color-primary) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-primary-text);
+    margin: 0;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+}
+
+h5 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.brand-text {
+    font-family: 'Montserrat', 'Inter', sans-serif;
+    color: var(--color-primary);
+}
+
+.wrap-btn {
+    padding-top: 10px;
+}
+
+.btn.btn--m {
+    padding: 16px 24px;
+}
+
+.btn.btn-primary {
+    color: #fff;
+    background-color: #1D7363;
+    border-color: #1D7363;
+}
+
+.btn {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    grid-gap: 8px;
+    gap: 8px;
+    background-color: initial;
+    vertical-align: middle;
+    cursor: pointer;
+    white-space: nowrap;
+    color: #000;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #000;
+}
+
+.m-container {
+    position: relative;
+    margin: 0 auto;
+    max-width: 1280px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.space.sec {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.space {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.m-container h2 {
+    margin-bottom: 40px;
+}
+
+.m-container h5 {
+    margin-bottom: 24px;
+}
+
+
+.tutorial-section .tutorial-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tutorial-section .tutorial-container .tutorial-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(25% - 20px);
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.tutorial-section .tutorial-container .tutorial-item__img {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tutorial-section .tutorial-container .tutorial-item__img img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+.tutorial-section .tutorial-container .tutorial-item__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.tutorial-section .tutorial-container .tutorial-item__content h5 {
+    margin: 0;
+}
+
+.tutorial-section .tutorial-container .tutorial-item__content h5.text-primary {
+    margin: 0;
+    color: #5fcf86;
+}
+
+/* Features section CSS removed - not used in current HTML */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+.blog-section .blog-container {
+    max-width: none;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.blog-section .posts-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    text-align: left;
+    align-items: stretch;
+    min-height: 500px;
+}
+
+
+.blog-section .small-posts-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+}
+
+.blog-section .post-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+    background: #f8f8f8;
+}
+
+.blog-section .post-item img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.blog-section .post-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.blog-section .large-post {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 500px;
+}
+
+.blog-section .large-post img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    flex: 1;
+}
+
+.blog-section .small-post {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: calc((100% - 20px) / 2);
+    position: relative;
+}
+
+.blog-section .small-post img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.blog-section .post-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 16px;
+    color: #ffffff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.blog-section .post-date {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.blog-section .post-title {
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 600;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Animation keyframes for explorer section */
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.explorer-section .explorer-container {
+    max-width: none;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: hidden;
+}
+
+.explorer-section .explorer-container .explorer-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #e5eae7 0%, #f0f5f2 100%);
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    gap: 40px;
+}
+
+.explorer-section .explorer-container .explorer-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.explorer-section .explorer-container .explorer-item__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex: 1;
+    max-width: 50%;
+    animation: slideInFromRight 1s ease-out;
+}
+
+.explorer-section .explorer-container .explorer-item__content .wrap-svg {
+    margin-bottom: 30px;
+}
+
+.explorer-section .explorer-container .explorer-item__content .wrap-svg svg {
+    width: 80px;
+    height: 80px;
+    color: var(--color-primary);
+}
+
+.explorer-section .explorer-container .explorer-item__content h2 {
+    margin-bottom: 25px;
+    line-height: 1.4;
+    font-size: 2rem;
+}
+
+.explorer-section .explorer-container .explorer-item__content p {
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    color: var(--color-secondary-text);
+    font-size: 1.1rem;
+}
+
+.explorer-section .explorer-container .explorer-item__content .wrap-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.explorer-section .explorer-container .explorer-item__img {
+    flex: 0 0 45%;
+    max-width: 45%;
+    animation: slideInFromLeft 1s ease-out;
+}
+
+.explorer-section .explorer-container .explorer-item__img img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Explorer section .second and .third variants removed - not used */
+
+.blog-section .blog-container {
+    display: flex;
+    flex-wrap: wrap;
+    grid-gap: 20px;
+    gap: 20px
+}
+
+/* CSS classes above are not used - removed for cleanup */
+
+/* Swiper CSS removed - not used in current HTML */
+
+/* Điều chỉnh kích thước tiêu đề bài viết lớn */
+.large-post .post-title {
+    font-size: 24px;
+}
+
+/* Desktop first approach - từ lớn xuống nhỏ */
+
+@media (max-width: 1199px) {
+    .m-container {
+        max-width: none;
+        padding: 0 20px;
+    }
+
+    .space.sec {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    /* Features section CSS removed */
+}
+
+@media (max-width: 1024px) {
+    .space.sec {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .tutorial-section .tutorial-container .tutorial-item {
+        width: calc(50% - 20px);
+        /* 2 per row */
+    }
+
+    /* Explorer section adjustments for tablet */
+    .explorer-section .explorer-container .explorer-item {
+        padding: 40px 30px;
+        gap: 30px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content h2 {
+        font-size: 1.8rem;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 991px) {
+    .m-container {
+        max-width: 720px;
+        padding: 0 20px;
+    }
+
+    .space.sec {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    /* Features section CSS removed */
+
+    /* Blog responsive: stack posts on narrow screens */
+    .posts-grid {
+        grid-template-columns: 1fr;
+        /* single column */
+        gap: 25px;
+        min-height: auto;
+    }
+
+    .large-post {
+        min-height: 350px;
+        order: 1;
+        /* Show large post first */
+    }
+
+    .small-posts-column {
+        order: 2;
+        /* Show small posts after large post */
+        gap: 25px;
+    }
+
+    .small-post {
+        min-height: 280px;
+        position: relative;
+    }
+
+    .small-post img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    /* Explorer section for small tablets */
+    .explorer-section .explorer-container .explorer-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 25px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__img {
+        flex: none;
+        max-width: 80%;
+        order: -1;
+        /* Move image to top */
+    }
+}
+
+@media (max-width: 767px) {
+    .m-container {
+        max-width: 540px;
+    }
+
+    .space.sec {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .tutorial-section .tutorial-container .tutorial-item {
+        width: 100%;
+        /* 1 per row */
+    }
+
+    .tutorial-section .tutorial-container .tutorial-item__img img {
+        width: 120px;
+        height: 120px;
+    }
+
+
+    .explorer-section .explorer-container .explorer-item {
+        padding: 30px 20px;
+        border-radius: 15px;
+        gap: 25px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+        line-height: 1.3;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content p {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__content .wrap-svg svg {
+        width: 60px;
+        height: 60px;
+    }
+
+    .explorer-section .explorer-container .explorer-item__img {
+        max-width: 90%;
+    }
+    /* Blog section mobile optimization */
+    .blog-section .posts-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .blog-section .small-posts-column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .blog-section .large-post {
+        min-height: 280px;
+    }
+
+    .blog-section .small-post {
+        min-height: 250px;
+        position: relative;
+    }
+
+    .blog-section .small-post img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    .blog-section .post-info {
+        padding: 12px;
+    }
+
+    .blog-section .post-title {
+        font-size: 14px;
+        line-height: 1.3;
+    }
+
+    .blog-section .post-date {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .m-container {
+        max-width: none;
+        margin: 0 16px;
+        padding: 0;
+    }
+
+    .space.sec {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    /* Features section CSS removed */
+
+    
+
+    
+}
+
+/* Features section pagination CSS removed */
